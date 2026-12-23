@@ -1,0 +1,8 @@
+{
+  "appId": "com.athenaeum.academy",
+  "appName": "Athenaeum",
+  "webDir": "out",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}
